@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <style>
+body {
+    background-color: black;
+    display: flex;
+    justify-content: center;   /* horizontally center */
+    align-items: center;       /* vertically center */
+    min-height: 100vh;         /* full screen height */
+    margin: 0;
+}
+
+* {
+    font-family: 'Arial', sans-serif;
+    box-sizing: border-box;
+}
+
+h1 {
+    color: white;
+    text-align: center;
+}
+
+input {
+    padding: 15px 50px;
+    border-radius: 10px;
+    border: 1px solid black;
+    width: 100%;  /* responsive input */
+    max-width: 300px;
+}
+
+input:hover {
+    box-shadow: 0 0 7px black, 0 0 15px rgba(37, 237, 221, 0.946), 0 0 25px aqua;
+    transition: all 1s;
+}
+
+button {
+    padding: 15px 20px;
+    border-radius: 10px;
+    border: none;
+    margin-left: 5px;
+    margin-top: 10px;
+    width: 100%;
+    max-width: 120px;
+}
+
+button:hover {
+    box-shadow: 0 0 7px black, 0 0 15px rgb(12, 244, 244), 0 0 25px rgb(15, 244, 236);
+    transition: all 1s;
+}
+
+.container {
+    display: flex;
+    flex-direction: column; /* stack input and button vertically */
+    align-items: center;
+    gap: 15px; /* spacing between elements */
+    width: 90%; 
+    max-width: 400px;
+}
+
+    </style>
+    <div class="container">
+    <h1>Guess the Number (1-10)</h1>
+    <input type="number" id="userNumber" placeholder="Enter a number 1-10">
+    <button onclick="checkNumber()">Guess</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
